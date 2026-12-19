@@ -25,7 +25,7 @@ jobs:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
           persist-credentials: false
       - name: Install Nix
-        uses: nixos/nix-installer-action@v1.1.0
+        uses: nixos/nix-installer-action@v1.1.1
         with:
           extra-conf: |
             trusted-public-keys = cache.ysun.co-1:WxPYwT5g3kt9XhUhHPpNLZKI9HIOsVVAuqSHpok8Qt4= cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=
